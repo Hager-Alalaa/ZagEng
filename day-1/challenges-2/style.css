@@ -1,0 +1,199 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Hanken Grotesk", sans-serif;
+}
+
+.container {
+  position: absolute;
+  display: flex;
+  flex-direction: row;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 20px;
+  border: 0;
+  outline: 0;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+.section-1,
+.section-2 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 30px;
+  padding: 30px;
+  width: 50%;
+}
+.section-1 {
+  border-radius: 20px;
+  color: white;
+  background: linear-gradient(
+    to bottom,
+    hsl(252, 100%, 67%),
+    hsl(241, 81%, 54%)
+  );
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+.result {
+  color: #cfc9c9;
+}
+.circle {
+  border-radius: 100%;
+  border: 0;
+  outline: 0;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  background: linear-gradient(
+    to bottom,
+    hsla(256, 72%, 46%, 1),
+    hsla(241, 72%, 46%, 0)
+  );
+  display: flex;
+  flex-direction: column;
+  padding: 15px;
+  width: 180px;
+  height: 180px;
+  text-align: center;
+  justify-content: center;
+}
+.circle h2 {
+  font-size: 50px;
+  font-weight: 600;
+}
+.circle p {
+  color: #9f9999;
+}
+.text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  gap: 10px;
+  color: #9f9999;
+}
+.text h2 {
+  color: white;
+}
+.text p {
+  color: #cfc9c9;
+  padding: 0 80px;
+}
+.section-2 h3,
+.section-1 h3 {
+  text-align: left;
+  font-weight: 700;
+  font-size: 22px;
+}
+.container-summary {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  text-align: center;
+  justify-content: center;
+  gap: 25px;
+}
+.container-summary > div {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+}
+.reaction,
+.visual,
+.memory,
+.verbal {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 15px;
+  box-shadow: rgba(191, 189, 189, 0.24) 0px 3px 8px;
+  border-radius: 20px;
+  width: 100%;
+}
+.reaction > div,
+.visual > div,
+.memory > div,
+.verbal > div {
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+}
+.reaction {
+  background-color: hsl(0, 100%, 67%, 0.1);
+  color: hsl(0, 100%, 67%);
+}
+.memory {
+  background-color: hsl(39, 100%, 56%, 0.1);
+  color: hsl(39, 100%, 56%);
+}
+.verbal {
+  background-color: hsl(166, 100%, 37%, 0.1);
+  color: hsl(166, 100%, 37%);
+}
+.visual {
+  background-color: hsl(234, 85%, 45%, 0.1);
+  color: hsl(234, 85%, 45%);
+}
+.section-2 button {
+  padding: 15px 30px;
+  background-color: hsl(224, 30%, 27%);
+  color: white;
+  border-radius: 20px;
+  width: 100%;
+  margin-bottom: 15px;
+  font-size: 15px;
+  border: 0;
+  outline: 0;
+  font-weight: 500;
+}
+.section-2 button:hover {
+  background: linear-gradient(
+    to bottom,
+    hsl(252, 100%, 67%),
+    hsl(241, 81%, 54%)
+  );
+}
+
+.degree {
+  font-weight: 800;
+  color: #3b3b3b;
+}
+.d-100 {
+  color: #9f9999;
+}
+@media (max-width: 375px) {
+  .container {
+    flex-direction: column;
+    margin: 5%;
+    width: 90%;
+    left: 0;
+    top: 0;
+    transform: translate(0,0);
+  }
+  .section-1,.section-2{
+    width: 100%;
+    gap: 30px;
+  padding: 20px;
+  }
+  .text p {
+  color: #cfc9c9;
+  padding: 0 40px;
+}
+.circle {
+  padding: 10px;
+  width: 150px;
+  height: 150px;
+  text-align: center;
+  justify-content: center;
+}
+.circle h2 {
+  font-size: 40px;
+  font-weight: 500;
+}
+
+}
