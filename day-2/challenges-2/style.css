@@ -1,0 +1,174 @@
+   * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background-color: #f3e5d8;
+            color: #5a4b3e;
+            line-height: 1.6;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .recipe-container {
+            max-width: 740px;
+            background-color: white;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        }
+
+        .recipe-content {
+            padding: 40px;
+        }
+        .recipe-image{
+            margin: 20px;
+        }
+        .recipe-image img {
+            width: 100%;
+            background-color: #e0d1c1;
+            background-image: linear-gradient(to right, #d4c4b1, #e8ddce);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #8b7a69;
+            font-size: 18px;
+            font-weight: 600;
+            border-radius: 20px;
+        }
+
+        h1 {
+            font-family: 'Young Serif', serif;
+            font-size: 40px;
+            color: #30231c;
+            margin-bottom: 24px;
+            line-height: 1.2;
+        }
+
+        .description {
+            font-size: 16px;
+            color: #7a6c5d;
+            margin-bottom: 32px;
+        }
+
+        .preparation-time {
+            background-color: #fff7fc;
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 32px;
+        }
+
+        .preparation-time h2 {
+            color: #7a284e;
+            font-size: 20px;
+            margin-bottom: 16px;
+        }
+
+        .preparation-time ul {
+            padding-left: 24px;
+        }
+
+        .preparation-time li {
+            margin-bottom: 8px;
+            padding-left: 16px;
+        }
+
+        .preparation-time li strong {
+            color: #5a4b3e;
+        }
+
+        .section-title {
+            font-family: 'Young Serif', serif;
+            font-size: 28px;
+            color: #854632;
+            margin-bottom: 24px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid #e8ddce;
+        }
+
+        .ingredients, .instructions, .nutrition {
+            margin-bottom: 32px;
+        }
+
+        ul, ol {
+            padding-left: 24px;
+        }
+
+        li {
+            margin-bottom: 12px;
+            padding-left: 16px;
+        }
+
+        .instructions li {
+            margin-bottom: 16px;
+            padding-left: 16px;
+        }
+        .instructions strong {
+            color: #30231c;
+        }
+
+        .nutrition-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 16px;
+        }
+
+        .nutrition-table tr {
+            border-bottom: 1px solid #e8ddce;
+        }
+
+        .nutrition-table tr:last-child {
+            border-bottom: none;
+        }
+
+        .nutrition-table td {
+            padding: 12px 32px;
+        }
+
+        .nutrition-table td:first-child {
+            padding-left: 32px;
+        }
+
+        .nutrition-table td:last-child {
+            color: #854632;
+            font-weight: 700;
+        }
+
+        .attribution {
+            text-align: center;
+            font-size: 14px;
+            color: #7a6c5d;
+            margin-top: 20px;
+            padding: 10px;
+        }
+
+        @media (max-width: 375px) {
+            body {
+                padding: 0;
+                background-color: white;
+            }
+
+            .recipe-container {
+                border-radius: 0;
+                box-shadow: none;
+            }
+
+            .recipe-content {
+                padding: 32px 24px;
+            }
+
+            .recipe-image {
+                height: 200px;
+                border-radius: 0;
+            }
+
+            h1 {
+                font-size: 36px;
+            }
+        }
